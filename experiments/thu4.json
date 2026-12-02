@@ -1,0 +1,3 @@
+{"note": "Từ thu3, dán thêm người cắt từ simulator vào bản sao ảnh thật để tăng mẫu person, lớp đang yếu nhất.",
+ "real": 1, "synth": {"count": 100}, "augment": {"fliplr": 0.5},
+ "offline": {"copies": 1, "apply_to": "real", "paste_person": 4}, "iterations": 400, "imgsz": 480, "freeze": 10}
